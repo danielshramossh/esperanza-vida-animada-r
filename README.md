@@ -32,7 +32,7 @@ La animación muestra cómo ha evolucionado la esperanza de vida promedio en Áf
 | Archivo | Descripción |
 |---|---|
 | `Esperanza de Vida.R` | Script completo: desde la exploración de datos hasta la animación final |
-| `Esperanza de Vida.gif` | Resultado renderizado de la animación |
+| `Esperanza de Vida (R).gif` | Resultado renderizado de la animación |
 
 ## ▶️ Cómo ejecutarlo
 
